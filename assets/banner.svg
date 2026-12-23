@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Gleno — Direito e tecnologia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0d1b33"/>
+      <stop offset="1" stop-color="#123a7a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#2f7bff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2f7bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7db4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#2a4a7f" stroke-width="2"/>
+  <!-- monograma GL -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="800">
+    <text x="84" y="228" font-size="150" fill="url(#mono)" letter-spacing="-6">GL</text>
+    <rect x="88" y="252" width="150" height="8" rx="4" fill="#2f7bff"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="330" y="148" font-size="72" font-weight="800" fill="#ffffff">Gleno</text>
+    <text x="333" y="196" font-size="30" font-weight="600" fill="#7db4ff">Direito + tecnologia e IA</text>
+    <rect x="333" y="214" width="72" height="5" rx="2.5" fill="#2f7bff"/>
+    <text x="333" y="258" font-size="23" fill="#c9d8f2">Estudante de Direito construindo sistemas reais</text>
+    <text x="333" y="292" font-size="23" fill="#c9d8f2">para problemas jurídicos e de operação</text>
+    <text x="333" y="330" font-size="19" fill="#8fa8cc">Salvador (BA) · 9º semestre · aprovado no 46º Exame da OAB</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="310" viewBox="0 0 580 310" role="img" aria-label="Legal Monitor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1626"/>
+      <stop offset="1" stop-color="#12294d"/>
+    </linearGradient>
+  </defs>
+  <rect width="580" height="310" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="578" height="308" rx="17" fill="none" stroke="#2a4a7f" stroke-width="2"/>
+  <rect x="0" y="0" width="580" height="6" rx="3" fill="#2f7bff"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="34" y="52" font-size="16" font-weight="700" letter-spacing="3" fill="#7db4ff">SISTEMA · JURÍDICO</text>
+    <text x="34" y="98" font-size="36" font-weight="800" fill="#ffffff">Legal Monitor</text>
+    <text x="34" y="134" font-size="19" fill="#c9d8f2">Publicações jurídicas cruzadas com os</text>
+    <text x="34" y="160" font-size="19" fill="#c9d8f2">clientes do escritório, com triagem de</text>
+    <text x="34" y="186" font-size="19" fill="#c9d8f2">pontuação explicada, prazos e relatórios.</text>
+    <text x="34" y="220" font-size="17" fill="#8fa8cc">Login com papéis, auditoria de quem fez</text>
+    <text x="34" y="244" font-size="17" fill="#8fa8cc">o quê, backup e 83 testes automatizados.</text>
+    <g font-size="15" font-weight="600" fill="#dbe8ff">
+      <rect x="34" y="262" width="82" height="30" rx="15" fill="#1b3358"/><text x="49" y="282">Python</text>
+      <rect x="126" y="262" width="96" height="30" rx="15" fill="#1b3358"/><text x="141" y="282">Streamlit</text>
+      <rect x="232" y="262" width="76" height="30" rx="15" fill="#1b3358"/><text x="247" y="282">SQLite</text>
+    </g>
+  </g>
+</svg>
